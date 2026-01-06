@@ -16,7 +16,7 @@ Nexus-AI is a high-performance, stateful AI agent built with a **Modern AI Stack
 - **Embeddings:** HuggingFace `all-MiniLM-L6-v2`
 
 ## 📦 Installation & Setup
-1. Clone the repository: `git clone https://github.com/your-username/nexus-ai-project.git`
+1. Clone the repository: `git clone https://github.com/neerajsongade25-ops/Nexus-AI.git`
 2. Create virtual environment: `python -m venv venv`
 3. Activate: `.\venv\Scripts\Activate.ps1`
 4. Install dependencies: `pip install -r requirements.txt`
